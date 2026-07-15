@@ -1,6 +1,9 @@
 import subprocess
+import sys
 from pathlib import Path
 from unittest.mock import MagicMock, patch
+
+import pytest
 
 import start
 
@@ -37,6 +40,7 @@ def test_windows_batch_launcher_is_ascii_with_crlf_line_endings():
     assert b"--check" in data
 
 
+@pytest.mark.skipif(sys.platform != "win32", reason="Windows batch launcher requires cmd.exe")
 def test_windows_batch_launcher_self_check_runs_in_cmd():
     result = subprocess.run(
         ["cmd.exe", "/d", "/c", "call 启动.bat --check"],
