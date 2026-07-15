@@ -1,0 +1,14 @@
+services:
+  api:
+    build:
+      context: .
+    env_file:
+      - .env
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - travel-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  travel-data:

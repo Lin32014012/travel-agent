@@ -1,0 +1,10 @@
+{
+  "device_id": "demo_device_001",
+  "destination": "广州",
+  "start_date": "2026-08-10",
+  "end_date": "2026-08-12",
+  "travelers": 2,
+  "budget": "每人 2500 元",
+  "interests": "岭南文化、粤菜、城市夜景",
+  "preferences": "公共交通优先，住宿靠近地铁，行程不要太赶"
+}

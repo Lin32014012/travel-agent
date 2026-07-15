@@ -1,0 +1,2 @@
+# Windows portable build dependencies
+pyinstaller>=6.19.0,<7.0.0

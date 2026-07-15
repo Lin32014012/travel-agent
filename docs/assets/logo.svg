@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title desc">
+  <title id="title">Travel Agent logo placeholder</title>
+  <desc id="desc">A route crossing a blue green globe beside the project name.</desc>
+  <defs>
+    <linearGradient id="globe" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f80ed"/>
+      <stop offset="1" stop-color="#20b486"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="240" rx="36" fill="#f7fafc"/>
+  <circle cx="126" cy="120" r="76" fill="url(#globe)"/>
+  <path d="M61 120h130M126 44c-28 26-43 50-43 76s15 50 43 76M126 44c28 26 43 50 43 76s-15 50-43 76M69 84h114M69 156h114" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".9"/>
+  <path d="M70 153c33-38 63-48 96-31" fill="none" stroke="#ffce56" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="70" cy="153" r="9" fill="#fff"/>
+  <path d="M166 122l-13-20 26 5z" fill="#fff"/>
+  <text x="235" y="110" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="54" font-weight="700" fill="#182230">全域旅游规划助手</text>
+  <text x="239" y="163" font-family="Arial, sans-serif" font-size="28" letter-spacing="3" fill="#4b6176">LLM TRAVEL AGENT</text>
+</svg>

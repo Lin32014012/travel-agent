@@ -1,0 +1,7 @@
+# Headless API deployment dependencies
+-r requirements-core.txt
+
+fastapi>=0.110.0,<1.0.0
+uvicorn>=0.29.0,<1.0.0
+sqlalchemy>=2.0.0,<3.0.0
+pydantic>=2.0.0,<3.0.0
