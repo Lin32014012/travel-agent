@@ -5,4 +5,4 @@
 
 # Desktop client
 PySide6>=6.6.0,<7.0.0
-requests>=2.31.0,<3.0.0
+requests>=2.34.2,<3.0.0
